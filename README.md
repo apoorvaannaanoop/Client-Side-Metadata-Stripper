@@ -2,6 +2,10 @@
 
 A simple web application that removes hidden metadata from PNG and JPEG images using browser-based processing.
 
+## Live Demo
+
+[Try Client-Side Metadata Stripper](https://apoorvaannaanoop.github.io/Client-Side-Metadata-Stripper/)
+
 ## Features
 
 - Upload PNG and JPEG images.

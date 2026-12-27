@@ -1,6 +1,6 @@
 # Client-Side Metadata Stripper
 
-A simple web application that removes hidden metadata from PNG and JPEG images using browser-based processing.
+A browser-based tool that extracts common image metadata and removes embedded metadata through Canvas re-encoding for PNG and JPEG images.
 
 ## Live Demo
 
@@ -47,3 +47,4 @@ An internet connection is required to load the Exifr library from its CDN.
 
 Images are processed locally in the browser.
 The application does not upload images to a backend server.
+The Exifr library is loaded from a CDN.

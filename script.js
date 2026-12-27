@@ -47,7 +47,7 @@ try {
     metadataInfo.textContent=JSON.stringify(metadata,null,2);
 }
 else{
-    metadataInfo.textContent="No EXIF or descriptive metadata found in this image.";
+    metadataInfo.textContent="No common EXIF or descriptive metadata fields detected.";
 }
 }
 catch(error){
@@ -57,16 +57,23 @@ catch(error){
     let imageURL=URL.createObjectURL(file)
     previewImage.src=imageURL
     let img=new Image();
-    img.onload=function(){
-        canvas.width=img.width
-        canvas.height=img.height
-        imageDimensions.textContent="Dimensions: "+img.width+" × "+img.height+" pixels";
-        imageSize.textContent="Original Size: "+(file.size/1024).toFixed(2)+" KB";
-        ctxt.drawImage(img,0,0)
-        downloadButton.disabled=false
-        statusMessage.textContent="Image uploaded successfully"
-    };
-    img.src=imageURL
+  img.onload=function(){
+    canvas.width=img.width
+    canvas.height=img.height
+    imageDimensions.textContent="Dimensions: "+img.width+" × "+img.height+" pixels";
+    imageSize.textContent="Original Size: "+(file.size/1024).toFixed(2)+" KB";
+    ctxt.drawImage(img,0,0)
+    downloadButton.disabled=false
+    statusMessage.textContent="Image uploaded successfully"
+};
+
+img.onerror=function(){
+    statusMessage.textContent="Could not load this image. The file may be corrupted.";
+    previewImage.src="";
+    downloadButton.disabled=true;
+};
+
+img.src=imageURL
 })
 let canvas=document.getElementById("canvas");
 let ctxt=canvas.getContext("2d");

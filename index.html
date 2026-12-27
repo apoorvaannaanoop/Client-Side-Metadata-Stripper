@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Metadata Stripper</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Clientside Metadata Stripper</h1>
+        <p>Remove hidden metadata from your images.</p>
+        <div class="upload-container" id="dropArea">
+            <h2>Upload Your Image</h2>
+            <p>Drag & Drop your image here or choose a file</p>
+            <input type="file" id="imageInput" accept="image/png,image/jpeg">
+            <p id="statusMessage"></p>
+            <p id="imageDimensions"></p>
+            <p id="imageSize"></p>
+            <p id="sizeDifference"></p>
+            <p id="cleanedSize"></p>
+            <pre id="metadataInfo"></pre>
+        </div>
+        <div id="preview">
+            <img id="previewImage" width="350">
+        </div>
+        <canvas id="canvas"></canvas>
+        <button id="downloadButton" disabled>Download Clean Image</button>
+        <script src="https://cdn.jsdelivr.net/npm/exifr/dist/full.umd.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>

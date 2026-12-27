@@ -1,0 +1,95 @@
+body {
+background-color: #F4F7FC;
+font-family: Arial,sans-serif;
+text-align: center;
+padding: 20px;
+margin:0
+}
+h1 {
+     color: #142D4E;
+     margin:10px 0px;
+     font-size: 28px;
+}
+p{
+color: #555555;
+font-size: 18px;
+}
+body>p{
+    margin:5px 0 15px;
+    font-size: 16px;
+}
+.upload-container{
+    background-color:white ;
+    padding:20px;
+    margin:20px auto;
+    width:45%;
+    max-width: 700px;
+    border-radius: 12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.8);
+}
+h2{
+    color:#142D4E;
+}
+#canvas{
+    display:none
+}
+#preview img{
+    max-width: 100%;
+    height:auto;
+    max-height: 300px;
+    border-radius: 10px;
+    margin:10px auto;
+}
+#downloadButton{
+    background-color:#2563EB;
+    color:white;
+    padding:12px 24px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor: pointer;
+}
+#downloadButton:hover{
+    background-color:#1D4ED8;
+}
+#downloadButton:disabled{
+    background-color:#9CA3AF;
+    cursor:not-allowed;
+}
+#downloadButton:enabled{
+    background-color: #1D4ED8;
+}
+#imageInput::file-selector-button{
+     background-color:#2563EB;
+    color:white;
+    padding:12px 24px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor: pointer;
+}
+#imageInput::file-selector-button:hover{
+    background-color:#1D4ED8;
+}
+#statusMessage{
+    margin-top:12px;
+    font-size:14px;
+
+}
+@media(max-width:600px){
+    .upload-container{
+        width:90%
+    }
+}
+#dropArea.dragover {
+    border: 2px dashed #2563EB;
+    background-color: #EAF1FF;
+}
+#metadataInfo {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+    box-sizing: border-box;
+    font-size: 13px;
+    text-align: left;
+}
